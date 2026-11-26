@@ -1,0 +1,1 @@
+{"version":3,"file":"UnauthorizedError.js","sourceRoot":"","sources":["../../../../src/exceptions/graphql/UnauthorizedError.ts"],"names":[],"mappings":";;;AAAA,qCAAuC;AAEvC,6DAA0D;AAG1D,MAAa,iBAAkB,SAAQ,sBAAY;IACjD;QACE,KAAK,CAAC,6BAAa,CAAC,cAAc,CAAC,CAAC;IACtC,CAAC;CACF;AAJD,8CAIC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"NotFoundError.js","sourceRoot":"","sources":["../../../../src/exceptions/rest/NotFoundError.ts"],"names":[],"mappings":";;;AAAA,6DAA0D;AAE1D,mDAAgD;AAEhD,MAAa,aAAc,SAAQ,6BAAa;IAC9C;QACE,KAAK,CAAC,6BAAa,CAAC,SAAS,EAAE,GAAG,CAAC,CAAC;IACtC,CAAC;CACF;AAJD,sCAIC"}

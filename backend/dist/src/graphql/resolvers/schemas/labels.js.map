@@ -1,0 +1,1 @@
+{"version":3,"file":"labels.js","sourceRoot":"","sources":["../../../../../src/graphql/resolvers/schemas/labels.ts"],"names":[],"mappings":";;;AAAA,6BAAwB;AAEX,QAAA,iBAAiB,GAAG,OAAC,CAAC,MAAM,CAAC;IACxC,IAAI,EAAE,OAAC,CAAC,MAAM,EAAE;SACb,GAAG,CAAC,CAAC,CAAC;SACN,GAAG,CAAC,GAAG,CAAC;CACZ,CAAC,CAAC;AAGU,QAAA,iBAAiB,GAAG,yBAAiB,CAAC,OAAO,EAAE,CAAC"}

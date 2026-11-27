@@ -16,6 +16,17 @@ interface TaskTableProps {
   activeFilters: TaskFilterInput;
 }
 
+interface TaskTableRow {
+  id: string;
+  name: string;
+  description: string;
+  status: string;
+  executor: string | null;
+  creator: string;
+  labels: { name: string }[];
+  createdAt: string;
+}
+
 export default function TasksTable({activeFilters}: TaskTableProps) {
   const run = useRun();
   const { t } = useTranslation();
@@ -40,7 +51,7 @@ export default function TasksTable({activeFilters}: TaskTableProps) {
     label: t('views.tasks.create'),
   };
 
-  const tasks = data?.getTasks
+  const tasks: TaskTableRow[] = data?.getTasks
     ? data.getTasks.map(
       ({ id, name, description, status, executor, creator, labels, createdAt }) => ({
         id,
@@ -55,7 +66,7 @@ export default function TasksTable({activeFilters}: TaskTableProps) {
     )
     : [];
 
-  const columns: TableConfig<Task>['columns'] = [
+  const columns: TableConfig<TaskTableRow>['columns'] = [
     {
       name: 'name',
       label: t('views.tasks.name'),
@@ -80,12 +91,14 @@ export default function TasksTable({activeFilters}: TaskTableProps) {
     {
       name: 'labels',
       label: t('views.tasks.labels'),
-      render: (id, value) =>
-        value.map((label) => (
-          <Badge key={label.name} bg="info" className="me-1 text-white">
-            {label.name}
-          </Badge>
-        )),
+      render: (_, value) =>
+        Array.isArray(value)
+          ? value.map((label) => (
+              <Badge key={label.name} bg="info" className="me-1 text-white">
+                {label.name}
+              </Badge>
+            ))
+          : null
     },
   ];
 

@@ -21,7 +21,7 @@ export interface TableConfig<T extends Data> {
   columns: Array<{
     name: string;
     label: string;
-    render?: (...options) => React.ReactNode;
+    render?: (id: string, value: T[keyof T]) => React.ReactNode;
   }>;
 
   data: Array<T>;

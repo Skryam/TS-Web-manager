@@ -1,7 +1,7 @@
 import { gql, TypedDocumentNode } from '@apollo/client';
 
 export interface GetTasksData {
-  getTasks: {
+  getTasks: Array<{
     id: string;
     name: string;
     description: string;
@@ -10,7 +10,7 @@ export interface GetTasksData {
     creator: { firstName: string; lastName: string };
     labels: { name: string }[];
     createdAt: string;
-  };
+  }>;
 }
 
 export interface TaskFilterInput {

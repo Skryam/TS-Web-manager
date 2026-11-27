@@ -8,8 +8,10 @@ import {
   useCallback,
 } from 'react';
 
+type PageError = string | undefined;
+
 interface PageErrorContextData {
-  setError: (error) => void;
+  setError: (error: PageError) => void;
   getError: () => any;
   clearError: () => void;
 }
@@ -23,10 +25,10 @@ interface PageErrorProviderProps {
 }
 
 export const PageErrorProvider = memo(function PageErrorProvider(props: PageErrorProviderProps) {
-  const [submitErrors, setSubmitErrors] = useState();
+  const [submitErrors, setSubmitErrors] = useState<PageError>(undefined);
 
   const getError = useCallback(() => submitErrors, [submitErrors]);
-  const setError = useCallback((error) => setSubmitErrors(error), []);
+  const setError = useCallback((error: PageError) => setSubmitErrors(error), []);
   const clearError = useCallback(() => setSubmitErrors(undefined), []);
 
   const context = useMemo<PageErrorContextData>(() => ({setError, getError, clearError}), [setError, getError]);

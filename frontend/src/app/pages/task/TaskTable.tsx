@@ -94,11 +94,11 @@ export default function TasksTable({activeFilters}: TaskTableProps) {
       render: (_, value) =>
         Array.isArray(value)
           ? value.map((label) => (
-              <Badge key={label.name} bg="info" className="me-1 text-white">
-                {label.name}
-              </Badge>
-            ))
-          : null
+            <Badge key={label.name} bg="info" className="me-1 text-white">
+              {label.name}
+            </Badge>
+          ))
+          : null,
     },
   ];
 

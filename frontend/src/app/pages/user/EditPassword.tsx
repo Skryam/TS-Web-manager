@@ -20,7 +20,7 @@ export default function EditPassword() {
   const {setError} = usePageErrorContext();
 
   const { error, data, loading } = useQuery(GET_USER_BY_ID, {
-    variables: { id: id ?? '' },
+    variables: { id: id! },
     skip: !isValid,
   });
 

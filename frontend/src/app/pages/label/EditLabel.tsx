@@ -21,7 +21,7 @@ export default function EditLabel() {
   const { setError } = usePageErrorContext();
 
   const { error, data, loading } = useQuery(GET_LABEL_BY_ID, {
-    variables: { id: id ?? '' },
+    variables: { id: id! },
     skip: !isValid,
   });
 

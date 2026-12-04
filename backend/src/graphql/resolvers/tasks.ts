@@ -1,12 +1,13 @@
 import { DefaultArgs, Resolvers } from '../resolversTypes';
 import { UnauthorizedError } from '../../exceptions/graphql/UnauthorizedError';
 import { Prisma } from '../../../generated/prisma';
+import { TaskFilters } from '../../types/TaskFilters';
 
 import { CreateTaskInput, createTaskSchema, UpdateTaskInput } from './schemas/tasks';
 
 export const taskResolver: Resolvers = {
   Query: {
-    getTasks: async (_, { filter }, { prisma, user }) => {
+    getTasks: async (_, { filter }: { filter?: TaskFilters | null }, { prisma, user }) => {
       if (!user) {
         throw new UnauthorizedError();
       }

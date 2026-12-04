@@ -25,7 +25,7 @@ export default function EditTask() {
   const { setError } = usePageErrorContext();
 
   const { error, data, loading } = useQuery(GET_TASK_BY_ID, {
-    variables: { id: id ?? '' },
+    variables: { id: id! },
     skip: !isValid,
   });
   const task = data?.getTask;

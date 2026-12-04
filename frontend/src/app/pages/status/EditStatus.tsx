@@ -21,7 +21,7 @@ export default function EditStatus() {
   const { setError } = usePageErrorContext();
   
   const { error, data, loading } = useQuery(GET_STATUS_BY_ID, {
-    variables: { id: id ?? '' },
+    variables: { id: id! },
     skip: !isValid,
   });
 

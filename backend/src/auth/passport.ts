@@ -6,7 +6,7 @@ import encrypt from '../../lib/secure';
 
 const prisma = getPrisma();
 
-passport.serializeUser((user: any, done) => {
+passport.serializeUser((user, done) => {
   done(null, user.id);
 });
 

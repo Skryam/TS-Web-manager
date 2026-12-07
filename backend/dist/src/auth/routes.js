@@ -93,9 +93,6 @@ router.use((_, res, next) => {
         return;
     }
     if (res.locals.handled) {
-        if (res.locals.data === undefined) {
-            return res.status(res.locals.statusCode || 204).end();
-        }
         return res
             .status(res.locals.statusCode || 200)
             .json(res.locals.data);

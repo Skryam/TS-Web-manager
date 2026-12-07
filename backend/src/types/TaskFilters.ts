@@ -1,6 +1,6 @@
 export interface TaskFilters {
-  statusId?: string,
-  executorId?: string,
-  labelId?: string[],
-  isCreatorOnly?: boolean,
+  statusId?: string;
+  executorId?: string;
+  labelId?: string[];
+  isCreatorOnly?: boolean;
 }

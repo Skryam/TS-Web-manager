@@ -27,7 +27,6 @@ export default function UsersList() {
       fullName: `${u.firstName} ${u.lastName}`,
     }))
     : [];
-  console.log(users);
 
   const columns: TableConfig<User>['columns'] = [
     {

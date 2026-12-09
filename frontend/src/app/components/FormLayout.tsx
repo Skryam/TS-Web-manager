@@ -5,7 +5,7 @@ import { FormProvider, UseFormReturn } from 'react-hook-form';
 import { ApolloClient } from '@apollo/client';
 
 import { usePageErrorContext } from '../context/PageErrorContext';
-import { getErrorCode } from '../../utils/GetErrorCode';
+import { getErrorCode } from '../../utils/getErrorCode';
 
 interface FormLayoutProps {
   title: string;

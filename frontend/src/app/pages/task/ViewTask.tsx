@@ -51,7 +51,7 @@ export default function ViewTask() {
               <div className="d-flex flex-wrap mb-3">
                 <span className="text-muted me-2">{t('views.tasks.view.executor')}:</span>
                 <span>
-                  {task.executor?.firstName
+                  {task.executor
                     ? `${task.executor.firstName} ${task.executor.lastName}`
                     : '—'}
                 </span>

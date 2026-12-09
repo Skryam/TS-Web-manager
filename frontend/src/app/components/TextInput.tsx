@@ -27,8 +27,6 @@ export const TextInput = ({
 
   const rawErrorMessage = fieldErrors?.message || '';
 
-  console.log(t(rawErrorMessage.replace('custom', '')));
-
   const message = rawErrorMessage.startsWith('custom:')
     ? t(rawErrorMessage.replace('custom', ''))
     : rawErrorMessage;

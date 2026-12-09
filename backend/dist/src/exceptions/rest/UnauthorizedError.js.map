@@ -1,1 +1,0 @@
-{"version":3,"file":"UnauthorizedError.js","sourceRoot":"","sources":["../../../../src/exceptions/rest/UnauthorizedError.ts"],"names":[],"mappings":";;;AAAA,6DAA0D;AAE1D,mDAAgD;AAEhD,MAAa,iBAAkB,SAAQ,6BAAa;IAClD;QACE,KAAK,CAAC,6BAAa,CAAC,YAAY,EAAE,GAAG,CAAC,CAAC;IACzC,CAAC;CACF;AAJD,8CAIC"}

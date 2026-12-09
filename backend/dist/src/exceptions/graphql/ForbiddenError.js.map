@@ -1,1 +1,0 @@
-{"version":3,"file":"ForbiddenError.js","sourceRoot":"","sources":["../../../../src/exceptions/graphql/ForbiddenError.ts"],"names":[],"mappings":";;;AAAA,qCAAuC;AAEvC,6DAA0D;AAG1D,MAAa,cAAe,SAAQ,sBAAY;IAC9C;QACE,KAAK,CAAC,6BAAa,CAAC,SAAS,CAAC,CAAC;IACjC,CAAC;CACF;AAJD,wCAIC"}
